@@ -1,0 +1,152 @@
+@keyframes fadeZoomIn {
+    from {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.hero-slika {
+    animation: fadeZoomIn 1.2s ease-out forwards;
+}
+
+/* ── Tablica ─────────────────────────────────────────────── */
+.eko-tablica {
+    font-family: 'Trebuchet MS', sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.eko-tablica thead tr {
+    background-color: #2d6a4f;
+    color: #ffffff;
+}
+
+.eko-tablica thead th {
+    padding: 12px 10px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    border: none;
+}
+
+.eko-tablica tbody tr:nth-child(odd) {
+    background-color: #f0f7f0;
+}
+
+.eko-tablica tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.eko-tablica tbody tr:hover {
+    background-color: #fefae0;
+    transition: background-color 0.2s ease;
+}
+
+.eko-tablica tbody td {
+    padding: 10px 10px;
+    border-bottom: 1px solid #d8f3dc;
+    vertical-align: middle;
+    font-size: 0.9rem;
+}
+
+/* ── Kategorija badge ─────────────────────────────────────── */
+.kategorija-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ── Gumbi ───────────────────────────────────────────────── */
+.btn-eko-dodaj {
+    background-color: #40916c;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 16px;
+    margin-top: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-eko-dodaj:hover {
+    background-color: #2d6a4f;
+    color: #ffffff;
+}
+
+.btn-eko-promjeni {
+    background-color: #4895ef;
+    color: #ffffff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-eko-promjeni:hover {
+    background-color: #2176cc;
+    color: #ffffff;
+}
+
+.btn-eko-obrisi {
+    background-color: #e63946;
+    color: #ffffff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-eko-obrisi:hover {
+    background-color: #b71c2a;
+    color: #ffffff;
+}
+
+/* ── Forma ───────────────────────────────────────────────── */
+.eko-forma {
+    background-color: #f8fff8;
+    padding: 28px 32px;
+    border-radius: 10px;
+    border: 1px solid #d8f3dc;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.eko-forma .form-label {
+    color: #2d6a4f;
+    font-weight: 600;
+}
+
+.eko-forma .form-control:focus,
+.eko-forma .form-select:focus {
+    border-color: #52b788;
+    box-shadow: 0 0 0 0.2rem rgba(82, 183, 136, 0.25);
+}
+
+.eko-forma h3 {
+    color: #2d6a4f;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
